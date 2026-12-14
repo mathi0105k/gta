@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Grove City</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app"></div>
+
+    <div id="hud">
+      <div class="hud-top">
+        <div class="health">
+          <div class="bar"><div id="healthFill"></div></div>
+          <span>Health</span>
+        </div>
+        <div class="speed"><b id="speedValue">0</b><span>km/h</span></div>
+      </div>
+      <div id="toast"></div>
+      <div class="controls">
+        WASD move &middot; Shift run &middot; Space jump &middot; F enter / exit car &middot; Mouse look &middot; Esc free mouse
+      </div>
+    </div>
+
+    <div id="start">
+      <div class="start-card">
+        <h1>Grove City</h1>
+        <p>A small open world. Walk the streets, find the red car, drive.</p>
+        <p class="hint">Click to play</p>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
